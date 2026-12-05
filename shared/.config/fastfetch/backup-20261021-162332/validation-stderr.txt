@@ -1,0 +1,10 @@
+
+(process:4): dconf-CRITICAL **: 16:24:15.709: unable to create file '/run/user/1000/dconf/user': Read-only file system.  dconf will not work properly.
+
+(process:4): dconf-CRITICAL **: 16:24:15.709: unable to create file '/run/user/1000/dconf/user': Read-only file system.  dconf will not work properly.
+
+(process:4): dconf-CRITICAL **: 16:24:15.709: unable to create file '/run/user/1000/dconf/user': Read-only file system.  dconf will not work properly.
+
+(process:4): dconf-CRITICAL **: 16:24:15.709: unable to create file '/run/user/1000/dconf/user': Read-only file system.  dconf will not work properly.
+
+(process:4): dconf-CRITICAL **: 16:24:15.709: unable to create file '/run/user/1000/dconf/user': Read-only file system.  dconf will not work properly.

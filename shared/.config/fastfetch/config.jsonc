@@ -1,0 +1,156 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+  "logo": {
+    "source": "CachyOS",
+    "type": "builtin",
+    "height": 25,
+    "width": 30,
+    "padding": {
+      "top": 3,
+      "left": 3
+    }
+  },
+  "modules": [
+    {
+      "type": "custom",
+      "format": "\u001b[97m┌──────────────────────Profile───────────────────────┐"
+    },
+    {
+      "type": "command",
+      "key": " USER",
+      "keyColor": "yellow",
+      "text": "echo 'Daffa Naufal Mumtaz Heryadi'",
+      "shell": "/usr/bin/bash"
+    },
+    {
+      "type": "command",
+      "key": "│ └@",
+      "keyColor": "yellow",
+      "text": "id -un",
+      "shell": "/usr/bin/bash"
+    },
+    {
+      "type": "custom",
+      "format": "\u001b[97m└────────────────────────────────────────────────────┘"
+    },
+    "break",
+    {
+      "type": "custom",
+      "format": "\u001b[97m┌──────────────────────Device────────────────────────┐"
+    },
+    {
+      "type": "host",
+      "key": " PC",
+      "keyColor": "red",
+      "format": "Advan WorkPlus"
+    },
+    {
+      "type": "cpu",
+      "key": "│ ├",
+      "showPeCoreCount": true,
+      "keyColor": "red"
+    },
+    {
+      "type": "gpu",
+      "key": "│ ├󰢮",
+      "keyColor": "red"
+    },
+    {
+      "type": "display",
+      "key": "│ ├󰍹",
+      "keyColor": "red"
+    },
+    {
+      "type": "memory",
+      "key": "│ ├",
+      "keyColor": "red"
+    },
+    {
+      "type": "disk",
+      "key": "│ └",
+      "keyColor": "red",
+      "format": "{1} / {2} ({3}) - {9}"
+    },
+    {
+      "type": "custom",
+      "format": "\u001b[97m└────────────────────────────────────────────────────┘"
+    },
+    "break",
+    {
+      "type": "custom",
+      "format": "\u001b[97m┌─────────────────────Environment────────────────────┐"
+    },
+    {
+      "type": "os",
+      "key": "󰌽 OS",
+      "keyColor": "green"
+    },
+    {
+      "type": "kernel",
+      "key": "│ ├",
+      "keyColor": "green"
+    },
+    {
+      "type": "de",
+      "key": "│ ├",
+      "keyColor": "green"
+    },
+    {
+      "type": "wm",
+      "key": "│ ├",
+      "keyColor": "green"
+    },
+    {
+      "type": "command",
+      "key": "│ ├󰀻",
+      "keyColor": "green",
+      "text": "pacman -Q dms-shell 2>/dev/null | awk '{print \"Dank Material Shell \" $2}' || echo 'Dank Material Shell version unavailable'",
+      "shell": "/usr/bin/bash"
+    },
+    {
+      "type": "terminal",
+      "key": "│ ├",
+      "keyColor": "green"
+    },
+    {
+      "type": "shell",
+      "key": "│ ├",
+      "keyColor": "green"
+    },
+    {
+      "type": "wmtheme",
+      "key": "│ ├󰛖",
+      "keyColor": "green"
+    },
+    {
+      "type": "font",
+      "key": "│ ├󰛖",
+      "keyColor": "green"
+    },
+    {
+      "type": "command",
+      "key": "│ ├",
+      "keyColor": "green",
+      "text": "fc-match monospace -f '%{family}\\n' | head -n 1",
+      "shell": "/usr/bin/bash"
+    },
+    {
+      "type": "command",
+      "key": "│ └󰏫",
+      "keyColor": "green",
+      "text": "gsettings get org.gnome.desktop.interface gtk-theme | tr -d \"'\" | sed 's/+default//'",
+      "shell": "/usr/bin/bash"
+    },
+    {
+      "type": "custom",
+      "format": "\u001b[97m└────────────────────────────────────────────────────┘"
+    },
+    "break",
+    {
+      "type": "colors",
+      "symbol": "background",
+      "paddingLeft": 0
+    },
+    "break"
+  ]
+}

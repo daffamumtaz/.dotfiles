@@ -1,0 +1,185 @@
+{
+  "$schema": "https://raw.githubusercontent.com/fastfetch-cli/fastfetch/2.70.0/doc/json_schema.json",
+  "logo": {
+    "type": "data",
+    "source": "$2          .       *\n        .   .---.    .\n$1           / .-. \\\n      .--./ /   \\ \\\n     /   / /_____\\ \\.\n$2    / / / /| | | |\\ \\\n   / / / / | | | | \\ \\\n$1  | | | /  |_|_|_|  \\ |\n  | | | |  /     \\  | |\n$2  | | | |  _     _  | |\n  | | | | (o)   (o) | |\n$1  | | | |     .     | |\n  | | |  \\   ___   /  |\n$2  | | |\\  '.___.' /|  |\n  | | | '.       .' |  |\n$1  | | |   /'---'\\  |  |\n  | | |.-'\\  /\\ /'-.  |\n$2  | | /    \\/  \\/   \\ |\n  | |/   .--\\__/--.  \\|\n$1  | /   /   /\\    \\   \\\n   /___/   /  \\    \\___\\\n$2     /    /    \\    \\\n    /____/      \\____\\\n$1       Y A C H I Y O\n$2       lunar signal",
+    "color": {
+      "1": "#7fb8ae",
+      "2": "#b5a9d6"
+    },
+    "padding": {
+      "right": 3,
+      "top": 2
+    }
+  },
+  "general": {
+    "detectVersion": true
+  },
+  "display": {
+    "separator": " : ",
+    "color": {
+      "keys": "#7fb8ae",
+      "output": "#cacfd8",
+      "separator": "#707e92"
+    },
+    "key": {
+      "width": 13
+    },
+    "showErrors": false,
+    "percent": {
+      "type": 1
+    },
+    "brightColor": false
+  },
+  "modules": [
+    {
+      "type": "custom",
+      "key": " ",
+      "format": "{#38;2;181;169;214}IDENTITY / UPTIME{#}"
+    },
+    {
+      "type": "title",
+      "key": "User      ",
+      "format": "{user-name}"
+    },
+    {
+      "type": "title",
+      "key": "Host      ",
+      "format": "{host-name}"
+    },
+    {
+      "type": "os",
+      "key": "OS        "
+    },
+    {
+      "type": "kernel",
+      "key": "Kernel    "
+    },
+    {
+      "type": "uptime",
+      "key": "Uptime    "
+    },
+    {
+      "type": "packages",
+      "key": "Packages  ",
+      "format": "{all} total / {pacman} pacman / {flatpak-all} flatpak"
+    },
+    "break",
+    {
+      "type": "custom",
+      "key": " ",
+      "format": "{#38;2;181;169;214}ENVIRONMENT / VERSION{#}"
+    },
+    {
+      "type": "wm",
+      "key": "Hyprland  "
+    },
+    {
+      "type": "command",
+      "key": "DMS       ",
+      "shell": "/bin/sh",
+      "text": "pacman -Q dms-shell 2>/dev/null | cut -d ' ' -f2"
+    },
+    {
+      "type": "terminal",
+      "key": "Terminal  "
+    },
+    {
+      "type": "command",
+      "key": "Fish      ",
+      "shell": "/bin/sh",
+      "text": "fish --version | sed 's/^fish, version //'"
+    },
+    {
+      "type": "command",
+      "key": "Starship  ",
+      "shell": "/bin/sh",
+      "text": "starship --version | head -n1 | cut -d ' ' -f2"
+    },
+    {
+      "type": "display",
+      "key": "Display   ",
+      "format": "{width}x{height}{?refresh-rate} / {refresh-rate} Hz{?}"
+    },
+    {
+      "type": "terminalfont",
+      "key": "Term font "
+    },
+    {
+      "type": "font",
+      "key": "UI font   "
+    },
+    {
+      "type": "command",
+      "key": "Nerd Font ",
+      "shell": "/bin/sh",
+      "text": "pacman -Q ttf-jetbrains-mono-nerd 2>/dev/null | cut -d ' ' -f2"
+    },
+    {
+      "type": "icons",
+      "key": "Icons     "
+    },
+    "break",
+    {
+      "type": "custom",
+      "key": " ",
+      "format": "{#38;2;181;169;214}HARDWARE / STATUS{#}"
+    },
+    {
+      "type": "cpu",
+      "key": "CPU       "
+    },
+    {
+      "type": "gpu",
+      "key": "GPU       "
+    },
+    {
+      "type": "memory",
+      "key": "RAM       "
+    },
+    {
+      "type": "swap",
+      "key": "Swap      "
+    },
+    {
+      "type": "disk",
+      "key": "Storage   ",
+      "folders": "/",
+      "format": "{size-used} / {size-total} ({size-percentage})"
+    },
+    {
+      "type": "localip",
+      "key": "LAN IP    ",
+      "format": "{ipv4}"
+    },
+    {
+      "type": "custom",
+      "key": "LAN IP    ",
+      "format": "unavailable",
+      "condition": {
+        "succeeded": false
+      }
+    },
+    {
+      "type": "battery",
+      "key": "Battery   "
+    },
+    {
+      "type": "command",
+      "key": "Adapter   ",
+      "shell": "/bin/sh",
+      "text": "found=0; for p in /sys/class/power_supply/*; do [ -r \"$p/type\" ] || continue; read -r t < \"$p/type\"; case \"$t\" in Mains|USB|USB_C|USB_PD) if [ -r \"$p/online\" ]; then read -r n < \"$p/online\"; [ \"$n\" = 1 ] && printf 'AC connected' || printf 'disconnected'; found=1; break; fi;; esac; done; [ \"$found\" = 1 ] || printf 'unavailable'"
+    },
+    "break",
+    {
+      "type": "custom",
+      "key": " ",
+      "format": "{#38;2;181;169;214}PALETTE{#}"
+    },
+    {
+      "type": "custom",
+      "key": " ",
+      "format": "{#38;2;127;184;174}\u2588\u2588\u2588  {#38;2;181;169;214}\u2588\u2588\u2588  {#38;2;202;207;216}\u2588\u2588\u2588  {#38;2;112;126;146}\u2588\u2588\u2588{#}"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+// Fastfetch config generated at https://fastfetch.dev/#generator
+// Save as ~/.config/fastfetch/config.jsonc
+// Note: Image logos need a terminal that supports the kitty protocol.
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+  "logo": {
+    "type": "kitty",
+    "source": "~/Pictures/terminal_logo.png"
+  },
+  "display": {
+    "separator": ": ",
+    "color": {
+      "keys": "blue"
+    },
+    "key": {
+      "width": 40
+    },
+    "percent": {
+      "type": 9
+    }
+  },
+  "modules": [
+    "title",
+    "separator",
+    "os",
+    "host",
+    "uptime",
+    "shell",
+    "display",
+    "de",
+    "wm",
+    "terminal",
+    "terminalfont",
+    "cpu",
+    "gpu",
+    "memory",
+    "disk",
+    "battery",
+    "break",
+    "colors"
+  ]
+}

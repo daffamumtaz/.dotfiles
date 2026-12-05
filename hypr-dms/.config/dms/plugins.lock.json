@@ -1,0 +1,66 @@
+{
+  "lockfileVersion": 1,
+  "plugins": {
+    "auroraClock": {
+      "repo": "https://github.com/Hedayatbakhshi/dms-aurora-clock",
+      "commit": "5994733ae309d934a8da94574beadd8db24ba275"
+    },
+    "calculator": {
+      "repo": "https://github.com/rochacbruno/DankCalculator",
+      "commit": "a27b80ad8c3dd42da11af83461674fb362817515"
+    },
+    "dankActions": {
+      "repo": "https://github.com/duxlabs-dev/dux-plugins",
+      "path": "DankActions",
+      "commit": "70e926ea529c729c7e2368e096046295f0d90d48"
+    },
+    "dankCalendarAgenda": {
+      "repo": "https://github.com/arqueon/dms-dankcalendar",
+      "commit": "9152baa39ae3bb76988cbc3425fab4c67e521b7c"
+    },
+    "dankKDEConnect": {
+      "repo": "https://github.com/duxlabs-dev/dux-plugins",
+      "path": "DankKDEConnect",
+      "commit": "70e926ea529c729c7e2368e096046295f0d90d48"
+    },
+    "dankLauncherKeys": {
+      "repo": "https://github.com/duxlabs-dev/dux-plugins",
+      "path": "DankLauncherKeys",
+      "commit": "70e926ea529c729c7e2368e096046295f0d90d48"
+    },
+    "dankTranslate": {
+      "repo": "https://github.com/alcxyz/DankTranslate",
+      "commit": "5f7d40b0902985c4990f3da24f373ba28a0e1895"
+    },
+    "displayProfile": {
+      "repo": "https://github.com/EienWolf/dms-displayprofile",
+      "commit": "5c67fabd2cd50b3116d7a15648dd053ef002ccb9"
+    },
+    "emojiPicker": {
+      "repo": "https://github.com/hthienloc/dms-plugins",
+      "path": "emojiPicker",
+      "commit": "47fd82f6046dc03bd5ca323a3d7f6fd00431ce1c"
+    },
+    "fullscreenPowerMenu": {
+      "repo": "https://github.com/JDKamalakar/DMS-Fullscreen_Power_Menu",
+      "commit": "3ec625d2e0105a063492249ef732a0ca91cf91b8"
+    },
+    "modernClock": {
+      "repo": "https://github.com/beefsizzle/ModernClockDMS",
+      "commit": "0d11d9fb560547a2589d59e456598f7c94847bae"
+    },
+    "prayerTimes": {
+      "repo": "https://github.com/muadzmo/prayertimes",
+      "commit": "d9ee1b1d51152b1d9ae792281d8e6a9a7f39a86a"
+    },
+    "quickCapture": {
+      "repo": "https://github.com/hthienloc/dms-plugins",
+      "path": "quickCapture",
+      "commit": "47fd82f6046dc03bd5ca323a3d7f6fd00431ce1c"
+    },
+    "webSearch": {
+      "repo": "https://github.com/devnullvoid/dms-web-search",
+      "commit": "821f5b437ea96739ce1cbc85ce324fb55e8884bb"
+    }
+  }
+}

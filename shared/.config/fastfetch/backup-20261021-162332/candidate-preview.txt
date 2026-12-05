@@ -1,0 +1,32 @@
+                           IDENTITY / UPTIME
+                           User       : neuralia
+          .       *        Host       : neuralia
+        .   .---.    .     OS         : CachyOS x86_64
+           / .-. \         Kernel     : Linux 7.2.11-1-cachyos
+      .--./ /   \ \        Uptime     : 4 hours, 13 mins
+     /   / /_____\ \.      Packages   : 1704 total / 1646 pacman / 58 flatpak
+    / / / /| | | |\ \      
+   / / / / | | | | \ \     ENVIRONMENT / VERSION
+  | | | /  |_|_|_|  \ |    Hyprland   : Hyprland 0.56.2 (Wayland)
+  | | | |  /     \  | |    DMS        : 1.6.3-1
+  | | | |  _     _  | |    Terminal   : ghostty 1.3.1-arch2.2
+  | | | | (o)   (o) | |    Fish       : 4.9.3
+  | | | |     .     | |    Starship   : 1.27.0
+  | | |  \   ___   /  |    Display    : 1920x1200
+  | | |\  '.___.' /|  |    Term font  : JetBrainsMono Nerd Font (12pt)
+  | | | '.       .' |  |   UI font    : Google Sans (11pt) [GTK2/3/4]
+  | | |   /'---'\  |  |    Nerd Font  : 3.5.1-2
+  | | |.-'\  /\ /'-.  |    Icons      : Tela-circle-dracula [GTK2/3/4]
+  | | /    \/  \/   \ |    
+  | |/   .--\__/--.  \|    HARDWARE / STATUS
+  | /   /   /\    \   \    CPU        : AMD Ryzen 5 6600H (12) @ 4.57 GHz
+   /___/   /  \    \___\   GPU        : AMD Radeon 680M [Integrated]
+     /    /    \    \      RAM        : 7.54 GiB / 14.86 GiB (51%)
+    /____/      \____\     Swap       : 163.26 MiB / 14.85 GiB (1%)
+       Y A C H I Y O       Storage    : 146.72 GiB / 336.78 GiB (44%)
+       lunar signal        LAN IP     : unavailable
+                           Battery    : 99% [AC Connected]
+                           Adapter    : AC connected
+                           
+                           PALETTE
+                           ███  ███  ███  ███

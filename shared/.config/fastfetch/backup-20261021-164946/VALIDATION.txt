@@ -1,0 +1,1 @@
+Candidate and default invocation: exit 0. JSON parse PASS. Junimo/DMS/battery status PASS. Only Fastfetch config changed.

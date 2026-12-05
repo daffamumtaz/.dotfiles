@@ -1,0 +1,1 @@
+config.jsonc absent before this change; default Fastfetch was active.

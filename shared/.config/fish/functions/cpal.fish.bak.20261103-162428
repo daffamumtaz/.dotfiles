@@ -1,0 +1,42 @@
+function cpal --description "Command Palette (Gum)"
+    if not command -q gum; or not command -q jq
+        echo "Dependencies: sudo pacman -S gum jq"
+        return 1
+    end
+
+    set -l db "$HOME/.config/command-manager/commands.json"
+    test -f "$db"; or begin
+        echo "Database missing: $db"
+        return 1
+    end
+
+    set -l mode (gum choose --header "COMMAND PALETTE" "★ Favorites" "All commands" "By category" "Exit")
+    or return
+
+    set -l entries
+    switch "$mode"
+        case "★ Favorites"
+            set entries (jq -r '.[] | select(.favorite == true) | "\(.name)\t\(.command)"' "$db")
+        case "All commands"
+            set entries (jq -r '.[] | "\(.name)\t\(.command)"' "$db")
+        case "By category"
+            set -l category (jq -r '[.[].category] | unique | .[]' "$db" | gum choose --header "CATEGORY")
+            or return
+            set entries (jq -r --arg c "$category" '.[] | select(.category == $c) | "\(.name)\t\(.command)"' "$db")
+        case "*"
+            return
+    end
+
+    if test (count $entries) -eq 0
+        echo "No commands in this view."
+        return
+    end
+
+    set -l selected (printf '%s\n' $entries | gum filter --placeholder "Search command..." --no-sort)
+    or return
+    set -l cmd (string split \t -- "$selected")[2]
+    if test -n "$cmd"
+        commandline -r -- "$cmd"
+        commandline -f repaint
+    end
+end

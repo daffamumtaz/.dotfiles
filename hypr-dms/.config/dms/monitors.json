@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "configurations": [
+    {
+      "id": "auto_5af6115",
+      "name": "",
+      "outputs": {
+        "eDP-1": {
+          "mode": "1920x1200@60.002",
+          "position": {
+            "x": 0,
+            "y": 0
+          },
+          "scale": 1.25,
+          "transform": "Normal",
+          "vrr": false,
+          "disabled": false,
+          "hyprland": {
+            "bitdepth": 10
+          }
+        }
+      }
+    },
+    {
+      "id": "auto_eed335ba",
+      "name": "",
+      "outputs": {
+        "eDP-1": {
+          "mode": "1920x1200@60.002",
+          "position": {
+            "x": 0,
+            "y": 0
+          },
+          "scale": 1.25,
+          "transform": "Normal",
+          "vrr": true,
+          "disabled": false,
+          "hyprland": {
+            "bitdepth": 10
+          }
+        },
+        "HDMI-A-1": {
+          "mode": "1920x1080@30.000",
+          "position": {
+            "x": 1536,
+            "y": 0
+          },
+          "scale": 1.25,
+          "transform": "Normal",
+          "vrr": true,
+          "disabled": false,
+          "hyprland": {}
+        }
+      }
+    },
+    {
+      "id": "profile_1792641911307_hduw0vo",
+      "name": "Duplicate",
+      "outputs": {
+        "eDP-1": {
+          "mode": "1920x1200@60.002",
+          "position": {
+            "x": 0,
+            "y": 0
+          },
+          "scale": 1,
+          "transform": "Normal",
+          "vrr": false,
+          "disabled": false,
+          "hyprland": {
+            "bitdepth": 10
+          }
+        }
+      }
+    },
+    {
+      "id": "profile_1792641952194_vfoe6sl",
+      "name": "Extend",
+      "outputs": {
+        "eDP-1": {
+          "mode": "1920x1200@60.002",
+          "position": {
+            "x": 0,
+            "y": 0
+          },
+          "scale": 1,
+          "transform": "Normal",
+          "vrr": false,
+          "disabled": false,
+          "hyprland": {
+            "bitdepth": 10
+          }
+        }
+      }
+    }
+  ]
+}

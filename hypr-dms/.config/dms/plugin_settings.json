@@ -1,0 +1,243 @@
+{
+  "dmsfilemanager": {
+    "enabled": true
+  },
+  "modernClock": {
+    "enabled": true
+  },
+  "calculator": {
+    "enabled": true,
+    "trigger": "="
+  },
+  "dmsThemeSync": {
+    "enabled": true,
+    "folderColorBaseThemeDark": "Papirus-Dark",
+    "folderColorBaseThemeLight": "",
+    "folderColorBaseTheme": "",
+    "uniformListBg": true,
+    "syncKvantum": true,
+    "syncTerminalFonts": true,
+    "syncFlatpak": true,
+    "syncFolderColor": true,
+    "syncCursorColor": true,
+    "applyMatugenColors": false
+  },
+  "dankKDEConnect": {
+    "enabled": true,
+    "selectedDeviceId": ""
+  },
+  "wallpaperCarousel": {
+    "enabled": true,
+    "itemWidth": 273,
+    "itemHeight": 381,
+    "cornerRadius": 3,
+    "carouselMode": "wrap",
+    "wallpaperDirectory": "/home/neuralia/Pictures/Wallpaper"
+  },
+  "webSearch": {
+    "enabled": true,
+    "searchEngines": [],
+    "disabledEngines": [
+      "duckduckgo",
+      "brave",
+      "bing",
+      "kagi",
+      "wikipedia",
+      "reddit",
+      "stackoverflow",
+      "ebay",
+      "amazon",
+      "nixpkgs",
+      "nixopts",
+      "pypi",
+      "npmjs",
+      "mdn",
+      "crates",
+      "twitter",
+      "linkedin",
+      "imdb",
+      "archlinux",
+      "aur",
+      "translate",
+      "images",
+      "maps",
+      "github",
+      "youtube"
+    ]
+  },
+  "dankActions": {
+    "enabled": true,
+    "variants": [
+      {
+        "id": "variant_wallpaperShortcut",
+        "name": "Wallpaper",
+        "icon": "image",
+        "displayText": "",
+        "displayCommand": "",
+        "clickCommand": "dms ipc call dash open wallpaper",
+        "middleClickCommand": "",
+        "rightClickCommand": "",
+        "updateInterval": 0,
+        "showIcon": true,
+        "showText": false,
+        "visibilityCommand": "",
+        "visibilityInterval": 0,
+        "iconColor": "primary"
+      }
+    ]
+  },
+  "dankPomodoroTimer": {
+    "enabled": true,
+    "showBarText": true,
+    "autoStartBreaks": false,
+    "workDuration": "20"
+  },
+  "dankLauncherKeys": {
+    "enabled": true
+  },
+  "hiddenBar": {
+    "enabled": false,
+    "widgetSelectionMode": "whitelist",
+    "hideCount": 10,
+    "widgetBlacklist": [],
+    "widgetWhitelist": [
+      "clipboard",
+      "colorPicker",
+      "dankTodoman",
+      "systemTray",
+      "notificationButton",
+      "obsidianCaptureLocal",
+      "prayerTimes",
+      "dankPomodoroTimer"
+    ],
+    "animDuration": 80,
+    "autoExpand": false,
+    "autoCollapse": false,
+    "usePopout": false,
+    "animateCollapse": false,
+    "popoutLayout": "row"
+  },
+  "emojiPicker": {
+    "enabled": true
+  },
+  "spotifyLike": {
+    "enabled": true
+  },
+  "simpleNotes": {
+    "enabled": true
+  },
+  "dankTodoman": {
+    "enabled": true,
+    "showCompleted": true
+  },
+  "tasks": {
+    "enabled": true
+  },
+  "obsidianCapture": {
+    "enabled": true,
+    "vaultPath": "/home/neuralia/Documents/Neuralia/Daily",
+    "filenameSuffix": ""
+  },
+  "obsidianCaptureLocal": {
+    "enabled": true,
+    "vaultPath": "/home/neuralia/Documents/Neuralia/🗓️  Daily",
+    "filenameSuffix": ""
+  },
+  "fullscreenPowerMenu": {
+    "enabled": true
+  },
+  "timeManager": {
+    "enabled": false,
+    "pomodoroWorkMinutes": 20,
+    "pomodoroSessionsBeforeLongBreak": 3,
+    "autoStartBreaks": true,
+    "autoDND": true,
+    "lastMode": "timer",
+    "displayMode": "progress"
+  },
+  "tabsLauncher": {
+    "enabled": true,
+    "noTrigger": true,
+    "trigger": ""
+  },
+  "recentFiles": {
+    "enabled": false,
+    "noTrigger": false,
+    "trigger": "rf",
+    "settingsVersion": 1
+  },
+  "dankTranslate": {
+    "enabled": true
+  },
+  "prayerTimes": {
+    "enabled": true,
+    "notificationUrgency": "normal",
+    "iconOnly": true
+  },
+  "amdGpuMonitor": {
+    "enabled": true,
+    "variants": [
+      {
+        "gpuPci": "0000:04:00.0",
+        "gpuType": "APU",
+        "originalName": "AMD Radeon Graphics",
+        "description": "Monitor your integrated AMD Radeon Graphics",
+        "icon": "desktop_windows",
+        "id": "variant_1792645973433",
+        "name": "AMD Radeon Graphics"
+      }
+    ],
+    "updateInterval": "15000"
+  },
+  "displayOutput": {
+    "enabled": false
+  },
+  "dankHyprlandWindows": {
+    "enabled": false
+  },
+  "displayProfile": {
+    "enabled": true
+  },
+  "hyprWorkspaceManager": {
+    "enabled": false
+  },
+  "screenRecorderYS": {
+    "enabled": false
+  },
+  "quickCapture": {
+    "enabled": true,
+    "recordSystemAudio": false,
+    "autoMinimize": true,
+    "ocrLanguage": "eng+chi_sim",
+    "defaultPresetIndex": "0",
+    "doneAction": "clipboard",
+    "defaultHideControlCenter": false,
+    "skipConfirm": true,
+    "defaultToolMode": "preset",
+    "recordMic": false
+  },
+  "scratchpadHelper": {
+    "enabled": false
+  },
+  "smartTimer": {
+    "enabled": false,
+    "noTrigger": true,
+    "hourglassStyle": "glassOfTime"
+  },
+  "focusTools": {
+    "enabled": true
+  },
+  "dankCalendarAgenda": {
+    "enabled": true
+  },
+  "auroraClock": {
+    "enabled": true
+  },
+  "systemVitals": {
+    "enabled": true,
+    "showTemp": false,
+    "fontSize": 14,
+    "ramUnit": "gb",
+    "detailSort": "memory"
+  }
+}

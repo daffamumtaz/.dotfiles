@@ -1,0 +1,30 @@
+function cmdadd --description "Add a command to Command Manager"
+    if not command -q gum; or not command -q jq
+        echo "Dependencies: sudo pacman -S gum jq"
+        return 1
+    end
+
+    set -l db "$HOME/.config/command-manager/commands.json"
+    set -l name (gum input --prompt "Name: " --placeholder "e.g. Update system")
+    or return
+    set -l category (gum input --prompt "Category: " --placeholder "System / Git / Projects")
+    or return
+    set -l cmd (gum input --prompt "Command: " --placeholder "command to insert")
+    or return
+    test -n "$name"; and test -n "$category"; and test -n "$cmd"; or begin
+        echo "All fields are required."
+        return 1
+    end
+
+    set -l favorite (gum confirm "Add to Favorites?" && echo true || echo false)
+    set -l tmp (mktemp)
+    jq --arg n "$name" --arg c "$category" --arg cmd "$cmd" --argjson fav "$favorite" \
+      '. + [{"name":$n,"category":$c,"command":$cmd,"favorite":$fav}]' "$db" > "$tmp"
+    and mv "$tmp" "$db"
+    or begin
+        rm -f "$tmp"
+        echo "Failed to update command database."
+        return 1
+    end
+    echo "Added: $name"
+end

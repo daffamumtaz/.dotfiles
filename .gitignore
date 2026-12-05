@@ -1,0 +1,27 @@
+# Cache & temporary files
+**/cache/
+**/.cache/
+*.cache
+*.tmp
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+**/logs/
+**/log/
+
+# Backup files
+*.bak
+*.bak-*
+*.backup*
+**/.dms-backups/
+
+# DankMaterialShell downloaded plugins & git cache (tracked via plugins.lock.json)
+hypr-dms/.config/dms/plugins/
+hypr-dms/.config/dms/.changelog-*
+hypr-dms/.config/dms/.firstlaunch
+
+# Fish runtime state
+shared/.config/fish/fish_variables

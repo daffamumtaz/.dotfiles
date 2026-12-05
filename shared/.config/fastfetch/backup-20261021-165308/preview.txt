@@ -1,0 +1,36 @@
+                      
+                      ┌──────── IDENTITY / UPTIME ────────┐
+          ,            User : [35Gneuralia
+         /\           ├ Host : [35Gneuralia
+     ___/  \___       ├ OS : [35GCachyOS x86_64
+   .'          '.     ├ Kernel : [35GLinux 7.2.11-1-cachyos
+  /              \    ├ Uptime : [35G4 hours, 42 mins
+ |    o      o    |   └ Packages : [35G1704 total · 1646 pacman · 58 flatpak
+ |       __       |   └──────────────────────────┘
+  \     \__/     /    
+ --\            /--   ┌──────── ENVIRONMENT / VERSION ────────┐
+    '._      _.'       Hyprland : [35GHyprland 0.56.2 (Wayland)
+       |    |         ├ 🐚 Shell : [35GDank Material Shell 1.6.3-1
+      _|    |_        ├ Ghostty : [35Gghostty 1.3.1-arch2.2
+       JUNIMO         ├ Fish : [35G4.9.3
+                      ├ Starship : [35G1.27.0
+                      ├ Display : [35G1920x1200
+                      ├ Term font : [35GJetBrainsMono Nerd Font (12pt)
+                      ├ UI font : [35GGoogle Sans (11pt) [GTK2/3/4]
+                      └ Icons : [35GTela-circle-dracula [GTK2/3/4]
+                      └──────────────────────────┘
+                      
+                      ┌──────── HARDWARE / STATUS ────────┐
+                       CPU : [35GAMD Ryzen 5 6600H (12) @ 4.57 GHz
+                      ├ GPU : [35GAMD Radeon 680M [Integrated]
+                      ├ RAM : [35G6.52 GiB / 14.86 GiB (44%)
+                      ├ Swap : [35G268.89 MiB / 14.85 GiB (2%)
+                      ├ Storage : [35G146.80 GiB / 336.78 GiB (44%) · btrfs
+                      ├ IP : [35Gunavailable
+                      ├ Battery : [35G[32m99%[0m Not charging
+                      └ Adaptor : [35GAC connected
+                      └──────────────────────────┘
+                      
+                      ┌──────── PALETTE ────────┐
+                      ███ teal  ███ lavender  ███ mist  ███ slate
+                      └──────────────────────────┘
