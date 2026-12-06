@@ -1,5 +1,5 @@
 # Font Configuration
-font-size = 12
+font-size = 10.5
 font-family = Google Sans Code
 
 # Window Configuration
@@ -7,6 +7,8 @@ window-decoration = false
 # Keep the full terminal width available for long side-by-side output.
 window-padding-x = 0
 window-padding-y = 12
+window-width = 88
+window-height = 35
 background-opacity = 0.88
 background-blur-radius = 20
 
@@ -50,5 +52,5 @@ keybind = shift+enter=text:\n
 gtk-single-instance = true
 
 # Catppuccin Mocha, with Sky as the cursor accent
-theme = Catppuccin Mocha
+theme = noctalia
 cursor-color = 89dceb
