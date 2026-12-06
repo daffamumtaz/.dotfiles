@@ -12,10 +12,14 @@
 **/logs/
 **/log/
 
-# Backup files
+# Backup & candidate files
 *.bak
 *.bak-*
+*.bak.*
 *.backup*
+*.before-restore-*
+**/backup-*/
+**/candidate-*
 **/.dms-backups/
 
 # DankMaterialShell downloaded plugins & git cache (tracked via plugins.lock.json)

@@ -87,8 +87,6 @@ hl.window_rule({
 	float = true,
 })
 hl.window_rule({ match = { class = "^(zoom)$" }, float = true })
-hl.layer_rule({ match = { namespace = "^(quickshell)$" }, no_anim = true })
-hl.layer_rule({ match = { namespace = "^dms:.*" }, no_anim = true })
 
 require("dms.colors")
 require("dms.outputs")
@@ -100,7 +98,7 @@ require("dms.windowrules")
 
 require("dms-theme-sync")
 
--- Catppuccin GTK integration for Qt 5/6 applications, including the share picker.
-hl.env("QT_QPA_PLATFORMTHEME", "gtk3")
-hl.env("QT_QPA_PLATFORMTHEME_QT6", "gtk3")
+-- Qt 6 theming via qt6ct (DMS DankMatugen palette)
+hl.env("QT_QPA_PLATFORMTHEME", "qt6ct")
+hl.env("QT_QPA_PLATFORMTHEME_QT6", "qt6ct")
 hl.window_rule({ match = { class = "^hyprland-share-picker$" }, float = true })

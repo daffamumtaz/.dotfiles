@@ -20,7 +20,7 @@
   "padHours12Hour": true,
   "springBounce": 2,
   "enableRippleEffects": false,
-  "blurEnabled": true,
+  "blurEnabled": false,
   "foregroundLayerTransparency": 0.7,
   "blurLayerOutlineOpacity": 0.09,
   "blurBorderColor": "secondary",
@@ -317,8 +317,8 @@
           "id": "focusedWindow",
           "enabled": true,
           "focusedWindowSize": 0,
-          "focusedWindowCompactMode": false,
-          "focusedWindowShowIcon": false
+          "focusedWindowShowIcon": false,
+          "focusedWindowShowAppName": true
         }
       ],
       "centerWidgets": [
@@ -368,7 +368,8 @@
           "showBatteryTime": false,
           "showBatteryPowerCharging": false,
           "showBatteryPowerDischarging": false,
-          "batteryStyle": "solid"
+          "batteryStyle": "solid",
+          "batteryDirection": "horizontal"
         },
         {
           "id": "controlCenterButton",
@@ -397,21 +398,21 @@
           "showPrinterIcon": true
         }
       ],
-      "spacing": 5,
-      "innerPadding": 8,
+      "spacing": 4,
+      "innerPadding": 0,
       "barInsetPadding": -1,
       "barLengthPadding": 0,
       "bottomGap": 0,
-      "attachToScreenEdge": true,
-      "transparency": 0.29,
-      "widgetTransparency": 0.64,
+      "attachToScreenEdge": false,
+      "transparency": 0.5,
+      "widgetTransparency": 0.8,
       "squareCorners": false,
       "noBackground": false,
       "maximizeWidgetIcons": false,
       "maximizeWidgetText": false,
       "widgetPadding": 8,
-      "batteryColorMode": "theme",
-      "gothCornersEnabled": true,
+      "batteryColorMode": "lowcharging",
+      "gothCornersEnabled": false,
       "gothCornerRadiusOverride": true,
       "gothCornerRadiusValue": 12,
       "borderEnabled": false,
@@ -442,22 +443,23 @@
       "shadowColorMode": "default",
       "shadowCustomColor": "#000000",
       "clickThrough": false,
-      "hoverPopouts": true,
+      "hoverPopouts": false,
       "hoverPopoutDelay": 150,
       "islandFloating": true,
       "islandUseOverlayLayer": false,
       "followInterfaceStyle": false,
-      "widgetFollowInterfaceStyle": false,
+      "widgetFollowInterfaceStyle": true,
       "widgetStyle": "pills",
       "rightClickAction": "spotlight",
-      "barLengthMode": "percent",
+      "barLengthMode": "full",
       "barLengthPercent": 100,
       "clickActionFollowMouse": true,
       "dot": false,
       "islandPalette": "dim",
       "island": false,
       "hideOnLastDisplay": false,
-      "middleClickAction": "settings"
+      "middleClickAction": "settings",
+      "surfaceColor": "default"
     },
     {
       "id": "dot1793099598402",
@@ -495,8 +497,8 @@
           "id": "focusedWindow",
           "enabled": true,
           "focusedWindowSize": 0,
-          "focusedWindowCompactMode": false,
-          "focusedWindowShowIcon": false
+          "focusedWindowShowIcon": false,
+          "focusedWindowShowAppName": true
         }
       ],
       "centerWidgets": [
@@ -534,11 +536,17 @@
           "enabled": true
         },
         {
-          "id": "memUsage",
+          "id": "sysmon",
           "enabled": true,
-          "showInGb": false,
-          "minimumWidth": false,
-          "showSwap": false
+          "popout": "processes",
+          "metrics": [
+            {
+              "device": "memory",
+              "vals": [
+                "used"
+              ]
+            }
+          ]
         },
         {
           "id": "battery",
@@ -546,7 +554,8 @@
           "showBatteryTime": false,
           "showBatteryPowerCharging": false,
           "showBatteryPowerDischarging": false,
-          "batteryStyle": "solid"
+          "batteryStyle": "solid",
+          "batteryDirection": "horizontal"
         },
         {
           "id": "controlCenterButton",
@@ -591,7 +600,7 @@
       "maximizeWidgetIcons": false,
       "maximizeWidgetText": false,
       "widgetPadding": 8,
-      "batteryColorMode": "theme",
+      "batteryColorMode": "lowcharging",
       "gothCornersEnabled": true,
       "gothCornerRadiusOverride": true,
       "gothCornerRadiusValue": 12,
@@ -695,9 +704,9 @@
       "allowWithoutTrigger": false
     }
   },
-  "configVersion": 42,
+  "configVersion": 50,
   "radiusStrength": 38,
-  "blurBorderEnabled": true,
+  "blurBorderEnabled": false,
   "dockConfigs": [
     {
       "id": "dock",
@@ -709,6 +718,7 @@
       "showOnLastDisplay": true,
       "position": 1,
       "mode": "compact",
+      "middleClickAction": "close",
       "taskbarAlign": "center",
       "widgetExpansion": "popout",
       "iconSize": 40,
@@ -722,10 +732,12 @@
       "smartAutoHide": false,
       "useOverlayLayer": false,
       "editOnRightClick": false,
+      "showEditWidgetsInContextMenu": true,
       "showOnFullscreen": false,
       "openOnOverview": false,
       "groupByApp": false,
       "separatePinnedAndRunningApps": false,
+      "showRunningApps": true,
       "restoreSpecialWorkspaceOnClick": false,
       "isolateDisplays": false,
       "indicatorStyle": "circle",
@@ -1067,11 +1079,22 @@
   "notepadDefaultMode": "slideout",
   "notepadTransparencyOverride": 0.7,
   "notepadSlideoutSide": "right",
-  "hyprlandScrollingFollowFocus": true,
+  "hyprlandScrollingFollowFocus": 1,
   "hyprlandWobbleEnabled": false,
   "hyprlandBlurVariant": "kawase",
   "displayFontFamily": "Google Sans",
   "acMonitorTimeout": 0,
   "acPostLockMonitorTimeout": 300,
-  "batteryPostLockMonitorTimeout": 120
+  "batteryPostLockMonitorTimeout": 120,
+  "barInsetPaddingSyncAll": false,
+  "m3ElevationOpacity": 53,
+  "m3ElevationEnabled": false,
+  "radiusMode": "fixed",
+  "blurStrength": 47,
+  "focusRingWidth": 1.5,
+  "scrollbarsEnabled": true,
+  "motionDuration": 0,
+  "controlCenterColumns": 8,
+  "reduceMotion": false,
+  "interfaceStyle": "classic"
 }

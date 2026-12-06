@@ -1,5 +1,5 @@
 # ╭──────────────────────────────────────────────╮
-# │ CachyOS · Fish · Ghostty · Starship        │
+# │ CachyOS · Fish · Kitty · Starship          │
 # ╰──────────────────────────────────────────────╯
 
 # ── Interactive shell ──────────────────────────
@@ -106,42 +106,7 @@ if status is-interactive
     abbr dcu 'docker compose up -d'
     abbr dcd 'docker compose down'
 
-    # ── FZF Command Palette ────────────────────
-
-    function cpal --description "Terminal command palette"
-        set -l commands \
-            "System|fastfetch" \
-            "Monitor|btop" \
-            "Update System|sudo pacman -Syu" \
-            "Update AUR|yay -Sua" \
-            "Search Packages|pacman -Ss" \
-            "Clean Cache|sudo paccache -r" \
-            "Hyprland Reload|hyprctl reload" \
-            "DMS Reload|dms ipc call reload" \
-            "Git Status|git status" \
-            "Git Diff|git diff" \
-            "Lazygit|lazygit" \
-            "Yazi|y" \
-            "Projects|cd ~/Projects"
-
-        set -l selected (
-            printf '%s\n' $commands |
-            fzf \
-                --delimiter='|' \
-                --with-nth=1 \
-                --prompt='Command Palette > ' \
-                --height=50% \
-                --layout=reverse \
-                --border=rounded
-        )
-
-        if test -n "$selected"
-            set -l cmd (string split -m 1 '|' "$selected")[2]
-            commandline -r -- "$cmd"
-        end
-    end
-
-    # Ctrl+P → Command Palette
+    # Ctrl+P → Command Palette (defined in functions/cpal.fish)
     bind \cp cpal
 
     # ── Catppuccin Mocha colors ─────────────────

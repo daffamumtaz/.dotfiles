@@ -7,26 +7,26 @@
     },
     "calculator": {
       "repo": "https://github.com/rochacbruno/DankCalculator",
-      "commit": "a27b80ad8c3dd42da11af83461674fb362817515"
+      "commit": "de63b2a40b823d6c08fb17dcf772251cf697e1e6"
     },
     "dankActions": {
       "repo": "https://github.com/duxlabs-dev/dux-plugins",
       "path": "DankActions",
-      "commit": "70e926ea529c729c7e2368e096046295f0d90d48"
+      "commit": "f1a7714d97cca1da09d08ab488499a8d8a23794c"
     },
     "dankCalendarAgenda": {
       "repo": "https://github.com/arqueon/dms-dankcalendar",
-      "commit": "9152baa39ae3bb76988cbc3425fab4c67e521b7c"
+      "commit": "287c09577471564400532e8eea4f081afe3d0ea7"
     },
     "dankKDEConnect": {
       "repo": "https://github.com/duxlabs-dev/dux-plugins",
       "path": "DankKDEConnect",
-      "commit": "70e926ea529c729c7e2368e096046295f0d90d48"
+      "commit": "f1a7714d97cca1da09d08ab488499a8d8a23794c"
     },
     "dankLauncherKeys": {
       "repo": "https://github.com/duxlabs-dev/dux-plugins",
       "path": "DankLauncherKeys",
-      "commit": "70e926ea529c729c7e2368e096046295f0d90d48"
+      "commit": "f1a7714d97cca1da09d08ab488499a8d8a23794c"
     },
     "dankTranslate": {
       "repo": "https://github.com/alcxyz/DankTranslate",
@@ -39,11 +39,11 @@
     "emojiPicker": {
       "repo": "https://github.com/hthienloc/dms-plugins",
       "path": "emojiPicker",
-      "commit": "47fd82f6046dc03bd5ca323a3d7f6fd00431ce1c"
+      "commit": "ee5951ae17acd191e32a8f99ff978834720810e9"
     },
     "fullscreenPowerMenu": {
       "repo": "https://github.com/JDKamalakar/DMS-Fullscreen_Power_Menu",
-      "commit": "3ec625d2e0105a063492249ef732a0ca91cf91b8"
+      "commit": "76dcaf70c71aac64e04aa2f4d37958248587e54f"
     },
     "modernClock": {
       "repo": "https://github.com/beefsizzle/ModernClockDMS",
@@ -56,11 +56,11 @@
     "quickCapture": {
       "repo": "https://github.com/hthienloc/dms-plugins",
       "path": "quickCapture",
-      "commit": "47fd82f6046dc03bd5ca323a3d7f6fd00431ce1c"
+      "commit": "ee5951ae17acd191e32a8f99ff978834720810e9"
     },
     "webSearch": {
       "repo": "https://github.com/devnullvoid/dms-web-search",
-      "commit": "821f5b437ea96739ce1cbc85ce324fb55e8884bb"
+      "commit": "b4af103bb915c90eeb28a50de27389e461355a23"
     }
   }
 }

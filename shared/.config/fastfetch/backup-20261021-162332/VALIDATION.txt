@@ -1,8 +1,0 @@
-Fastfetch 2.70.0; strict JSON (valid JSONC) parse PASS.
-Candidate render exit 0; headings/data/fallback PASS.
-Default invocation after activation exit 0; config discovery PASS.
-Fish greeting, Ghostty config, Starship hash unchanged PASS.
-GTK theme and cursor modules absent PASS.
-Only baseline dconf warnings from sandbox; LAN detection unavailable here.
-Schema reference pinned to official 2.70.0; fields cross-checked with schema and local parser, no standalone JSON Schema validator installed.
-Rollback: mv ~/.config/fastfetch/config.jsonc ~/.config/fastfetch/config.jsonc.disabled-backup-20261021-162332

@@ -1,1 +1,0 @@
-Fastfetch 2.70.0 candidate and default invocation exit 0; stderr empty. All four framed sections, Junimo logo, DMS shell label, and Linux battery output present.

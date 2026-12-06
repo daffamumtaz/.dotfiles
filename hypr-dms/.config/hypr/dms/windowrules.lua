@@ -19,5 +19,8 @@ hl.window_rule({ match = { class = "^dev.duxlabs.shell$" }, float = true })
 -- DMS-RULE: id=wr_1794537128948433904, name=xdg-desktop-portal-gtk
 hl.window_rule({ match = { class = "^xdg-desktop-portal-gtk$", float = true }, float = true, size = { 500, 500 } })
 
+-- DMS-RULE: id=dms-floating-windows, name=DMS Floating Windows
+hl.window_rule({ match = { class = "^(dev\\.duxlabs\\.shell|com\\.danklinux\\.dms)$" }, float = true })
+
 -- DMS-RULE: id=dms-window-opaque, name=DMS Window Opaque
 hl.window_rule({ match = { class = "^(dev\\.duxlabs\\.shell|com\\.danklinux\\.dms)$" }, opaque = true })

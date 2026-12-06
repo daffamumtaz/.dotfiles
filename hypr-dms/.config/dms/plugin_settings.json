@@ -1,7 +1,4 @@
 {
-  "dmsfilemanager": {
-    "enabled": true
-  },
   "modernClock": {
     "enabled": true
   },
@@ -9,30 +6,9 @@
     "enabled": true,
     "trigger": "="
   },
-  "dmsThemeSync": {
-    "enabled": true,
-    "folderColorBaseThemeDark": "Papirus-Dark",
-    "folderColorBaseThemeLight": "",
-    "folderColorBaseTheme": "",
-    "uniformListBg": true,
-    "syncKvantum": true,
-    "syncTerminalFonts": true,
-    "syncFlatpak": true,
-    "syncFolderColor": true,
-    "syncCursorColor": true,
-    "applyMatugenColors": false
-  },
   "dankKDEConnect": {
     "enabled": true,
     "selectedDeviceId": ""
-  },
-  "wallpaperCarousel": {
-    "enabled": true,
-    "itemWidth": 273,
-    "itemHeight": 381,
-    "cornerRadius": 3,
-    "carouselMode": "wrap",
-    "wallpaperDirectory": "/home/neuralia/Pictures/Wallpaper"
   },
   "webSearch": {
     "enabled": true,
@@ -86,57 +62,11 @@
       }
     ]
   },
-  "dankPomodoroTimer": {
-    "enabled": true,
-    "showBarText": true,
-    "autoStartBreaks": false,
-    "workDuration": "20"
-  },
   "dankLauncherKeys": {
     "enabled": true
   },
-  "hiddenBar": {
-    "enabled": false,
-    "widgetSelectionMode": "whitelist",
-    "hideCount": 10,
-    "widgetBlacklist": [],
-    "widgetWhitelist": [
-      "clipboard",
-      "colorPicker",
-      "dankTodoman",
-      "systemTray",
-      "notificationButton",
-      "obsidianCaptureLocal",
-      "prayerTimes",
-      "dankPomodoroTimer"
-    ],
-    "animDuration": 80,
-    "autoExpand": false,
-    "autoCollapse": false,
-    "usePopout": false,
-    "animateCollapse": false,
-    "popoutLayout": "row"
-  },
   "emojiPicker": {
     "enabled": true
-  },
-  "spotifyLike": {
-    "enabled": true
-  },
-  "simpleNotes": {
-    "enabled": true
-  },
-  "dankTodoman": {
-    "enabled": true,
-    "showCompleted": true
-  },
-  "tasks": {
-    "enabled": true
-  },
-  "obsidianCapture": {
-    "enabled": true,
-    "vaultPath": "/home/neuralia/Documents/Neuralia/Daily",
-    "filenameSuffix": ""
   },
   "obsidianCaptureLocal": {
     "enabled": true,
@@ -146,26 +76,6 @@
   "fullscreenPowerMenu": {
     "enabled": true
   },
-  "timeManager": {
-    "enabled": false,
-    "pomodoroWorkMinutes": 20,
-    "pomodoroSessionsBeforeLongBreak": 3,
-    "autoStartBreaks": true,
-    "autoDND": true,
-    "lastMode": "timer",
-    "displayMode": "progress"
-  },
-  "tabsLauncher": {
-    "enabled": true,
-    "noTrigger": true,
-    "trigger": ""
-  },
-  "recentFiles": {
-    "enabled": false,
-    "noTrigger": false,
-    "trigger": "rf",
-    "settingsVersion": 1
-  },
   "dankTranslate": {
     "enabled": true
   },
@@ -174,35 +84,8 @@
     "notificationUrgency": "normal",
     "iconOnly": true
   },
-  "amdGpuMonitor": {
-    "enabled": true,
-    "variants": [
-      {
-        "gpuPci": "0000:04:00.0",
-        "gpuType": "APU",
-        "originalName": "AMD Radeon Graphics",
-        "description": "Monitor your integrated AMD Radeon Graphics",
-        "icon": "desktop_windows",
-        "id": "variant_1792645973433",
-        "name": "AMD Radeon Graphics"
-      }
-    ],
-    "updateInterval": "15000"
-  },
-  "displayOutput": {
-    "enabled": false
-  },
-  "dankHyprlandWindows": {
-    "enabled": false
-  },
   "displayProfile": {
     "enabled": true
-  },
-  "hyprWorkspaceManager": {
-    "enabled": false
-  },
-  "screenRecorderYS": {
-    "enabled": false
   },
   "quickCapture": {
     "enabled": true,
@@ -215,14 +98,6 @@
     "skipConfirm": true,
     "defaultToolMode": "preset",
     "recordMic": false
-  },
-  "scratchpadHelper": {
-    "enabled": false
-  },
-  "smartTimer": {
-    "enabled": false,
-    "noTrigger": true,
-    "hourglassStyle": "glassOfTime"
   },
   "focusTools": {
     "enabled": true

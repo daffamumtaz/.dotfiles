@@ -2,8 +2,8 @@
 
 hl.config({
 	general = {
-		gaps_in = 5,
-		gaps_out = 5,
+		gaps_in = 4,
+		gaps_out = 4,
 		border_size = 1,
 		resize_on_border = true,
 		layout = "scrolling",
@@ -12,7 +12,7 @@ hl.config({
 		direction = "right",
 		column_width = 0.5,
 		fullscreen_on_one_column = true,
-		follow_focus = true,
+		follow_focus = 1,
 	},
 	decoration = {
 		rounding = 12,
@@ -27,6 +27,10 @@ hl.config({
 	},
 })
 
+-- Hand-written or migrated hyprland.lua often lacks these; Hyprland would tween every DMS layer move.
+hl.layer_rule({ match = { namespace = "^(quickshell)$" }, no_anim = true })
+hl.layer_rule({ match = { namespace = "^dms:.*" }, no_anim = true })
+
 hl.layer_rule({
 	match = { namespace = "^dms:.*$" },
 	xray = true,
@@ -34,5 +38,10 @@ hl.layer_rule({
 
 hl.layer_rule({
 	match = { namespace = "^dms:bar$" },
+	xray = true,
+})
+
+hl.layer_rule({
+	match = { namespace = "^dms:dankisland$" },
 	xray = true,
 })
