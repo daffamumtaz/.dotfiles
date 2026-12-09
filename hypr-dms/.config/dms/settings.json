@@ -297,27 +297,31 @@
           "showWorkspaceIndex": true,
           "showWorkspacePadding": true,
           "workspaceIndicatorCompact": true,
-          "workspaceIndicatorStyle": "dots",
+          "workspaceIndicatorStyle": "expressive",
           "showSpecialWorkspaces": true,
           "showOccupiedWorkspacesOnly": false,
-          "showWorkspaceApps": false,
+          "showWorkspaceApps": true,
           "showWorkspaceName": false,
-          "workspaceIndicatorRoundness": -1
+          "workspaceIndicatorRoundness": -1,
+          "showEmptyWorkspaces": false,
+          "overflowMode": "section"
         },
         {
           "id": "runningApps",
-          "enabled": true,
+          "enabled": false,
           "runningAppsCompactMode": true,
           "runningAppsGroupByApp": true,
-          "runningAppsCurrentWorkspace": true,
+          "runningAppsCurrentWorkspace": false,
           "runningAppsCurrentMonitor": true,
-          "overflowMode": "bar"
+          "overflowMode": "bar",
+          "runningAppsOtherWorkspaces": false,
+          "scrollEnabled": true
         },
         {
           "id": "focusedWindow",
           "enabled": true,
-          "focusedWindowSize": 0,
-          "focusedWindowShowIcon": false,
+          "focusedWindowSize": 1,
+          "focusedWindowShowIcon": true,
           "focusedWindowShowAppName": true
         }
       ],
@@ -359,8 +363,33 @@
         "clipboard",
         "systemTray",
         {
-          "id": "systemVitals",
-          "enabled": true
+          "id": "sysmon",
+          "enabled": true,
+          "metrics": [
+            {
+              "device": "cpu",
+              "vals": [
+                "usage"
+              ],
+              "graph": false,
+              "on": true
+            },
+            {
+              "device": "memory",
+              "vals": [
+                "used"
+              ],
+              "graph": false,
+              "on": true,
+              "percent": false
+            }
+          ],
+          "overflowMode": "bar",
+          "separator": "dot",
+          "style": "icon",
+          "label": "icon",
+          "colorMode": "primary",
+          "popout": "processes"
         },
         {
           "id": "battery",
